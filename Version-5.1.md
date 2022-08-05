@@ -12,6 +12,7 @@ Version 5.1:
 - Changed and adapted to a more skinny version of the GDPS box in the Find page (https://gdpshub.com/find)
 - Added the PHP code (freaking works now ffs)
 - Added visual elements for future pagination system in the Find page (https://gdpshub.com/find)
+- Added error pages for the website, no longer Unix messages on your screen! (https://gdpshub.com/404.html)
 
 <hr>
 
