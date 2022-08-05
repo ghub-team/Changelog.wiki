@@ -1,1 +1,1 @@
-Welcome to the changelog wiki!
+Here are all the changes made to the website so far since it's 5th release, August 2022.
