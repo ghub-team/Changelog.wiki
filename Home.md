@@ -1,1 +1,0 @@
-Opening the Changelog wiki, where we will write all the changes we'll make on the website for future updates and hotfixes.
