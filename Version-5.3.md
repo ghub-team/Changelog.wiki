@@ -1,4 +1,4 @@
-## Main Features
+## Main Changes
 - Added GDPS Of The Week.
 - Added GDPS Roulette.
 - Added GDPS Switcher.
