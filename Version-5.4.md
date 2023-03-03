@@ -4,6 +4,7 @@
 - Added User Socials.
 - Added GDPS Tutorials.
 - Added new system for Ratings.
+- Added Markdown Support.
 - GDPS Page Rework.
 
 ## Minor Changes
