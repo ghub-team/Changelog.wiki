@@ -2,7 +2,7 @@
 - Added GDPS Comments.
 - Added User Posts.
 - Added User Socials.
-- Added GDPS Tutorials.
+- Added Iconic GDPSs.
 - Added new system for Ratings.
 - Added Markdown Support.
 - GDPS Page Rework.
