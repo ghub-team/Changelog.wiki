@@ -1,5 +1,3 @@
-THE V5.4 UPDATE.
-
 ## Main Changes
 - Added THE GDPS DASHBOARD 
 - Added GDPS Comments. 
