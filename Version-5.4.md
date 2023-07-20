@@ -8,8 +8,7 @@ THE V5.4 UPDATE.
 - Added User Posts. 
 - Added User Socials.
 - Added Iconic GDPSs. 
-- Added new system for Ratings. 
-- Added Betatester Mode. 
+- Added new system for Ratings.
 - Added Markdown Support.
 - Added Password resetting with email. 
 - Added Language support. 
