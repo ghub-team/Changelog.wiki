@@ -1,1 +1,0 @@
-GDPS Hub Changelog | The GDPS Hub Team, 2020-2023
